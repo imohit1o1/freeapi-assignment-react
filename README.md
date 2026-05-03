@@ -11,34 +11,38 @@ A professional, unified dashboard built with React to explore various endpoints 
 The project adheres to a strict **Beige and Forest Green** aesthetic, explicitly avoiding pure white to create a soft, professional, and accessible visual experience.
 
 - **Theme:** Subtle Cream Beige (`#faf8f0`) and Professional Forest Green (`#2e7d32`).
-- **Layout:** Fully centered `max-w-7xl` layout for optimal readability across devices.
-- **Components:** Minimalist cards, low-contrast UI elements, and a focus on information hierarchy.
+- **Contrast:** Low-contrast UI with reduced opacity for secondary elements to minimize eye strain.
+- **Layout:** Fully centered `max-w-7xl` layout with a condensed hero section to prioritize data visibility.
+- **Components:** Minimalist cards and a clean, unified design system.
 
-## 🚀 Key Features
-While the assignment suggested separate projects for each API, this implementation provides a **unified explorer hub** for superior user experience and code reusability:
+## 🚀 Key Features & Architecture
+While the assignment suggested separate projects for each API, this implementation provides a **unified explorer hub** gated by a global authentication system:
 
-- **Unified Dashboard:** Fast access to 7+ different API modules from a single landing page.
-- **Modular Architecture:** Each feature (Users, YouTube, Products, etc.) is a standalone React component.
-- **Custom Hooks:** Implemented a robust `useFetch` hook for efficient data retrieval and error handling.
-- **Professional Pagination:** Custom pagination logic with clear visual states (disabled, active, loading).
-- **Responsive Design:** Fully fluid grid and flexbox layouts designed for mobile and desktop.
+- **Global Authentication:** Site-wide access control. Users must register/login to access the dashboard.
+- **Service Layer:** Centralized API logic in `authService.js` for clean separation of concerns.
+- **Custom Hooks:** 
+  - `useAuth`: Manages global user state, session persistence, and auth methods.
+  - `useFetch`: Handles paginated data retrieval for all API modules.
+- **Unified Dashboard:** Direct access to 7+ API modules through a high-performance grid layout.
+- **Professional Pagination:** Integrated pagination with dynamic states (disabled/active/loading).
+- **Responsive Design:** Fluid grid and flexbox layouts optimized for all screen sizes.
 
 ## 🛠️ Integrated API Modules
-The application fetches and displays data from the following FreeAPI endpoints:
+The application seamlessly integrates the following FreeAPI endpoints:
 
-1.  **Authentication:** Complete flow with registration, login, logout, and persistent user sessions.
-2.  **Random Users:** Detailed user profiles with location and contact data.
-2.  **YouTube Content:** Trending video streams with thumbnail previews.
-3.  **Product Catalog:** Random product listings with category filtering.
-4.  **Quotes:** Curated inspirational wisdom.
-5.  **Meals:** Global recipes and culinary discovery.
-6.  **Jokes:** Chuck Norris facts and community humor.
-7.  **Cats:** Random feline companions with high-quality images.
+1.  **Authentication:** Complete flow with registration, login, logout, and persistent sessions.
+2.  **Random Users:** Detailed user profiles with geographic and contact data.
+3.  **YouTube Content:** Trending video streams with interactive previews.
+4.  **Product Catalog:** Random product listings with category metadata.
+5.  **Quotes:** Curated inspirational wisdom and daily quotes.
+6.  **Meals:** Global culinary recipes and cuisines.
+7.  **Jokes:** Chuck Norris facts and community-driven humor.
+8.  **Cats:** Random feline discovery with high-quality visual content.
 
 ## 💻 Tech Stack
-- **Framework:** React 19 (TypeScript/JSX)
-- **Build Tool:** Vite
-- **Styling:** Tailwind CSS (Modern Theme Configuration)
+- **Framework:** React 19
+- **Build Tool:** Vite 8
+- **Styling:** Tailwind CSS 4 (Modern utility-first architecture)
 - **Icons:** Lucide React
 - **Deployment:** Vercel
 
