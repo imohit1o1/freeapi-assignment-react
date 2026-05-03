@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --color-beige-50: #faf8f0; /* Very subtle, soft cream-beige */
+  --color-beige-100: #f2efe4; /* Soft contrast for cards */
+  --color-beige-200: #e8e4d3; /* For hover states */
+  --color-forest-50: #f1f4f2;
+  --color-forest-100: #dce4de;
+  --color-forest-500: #2e7d32; /* Softer forest green */
+  --color-forest-600: #1b5e20;
+  --color-forest-900: #102e12;
+  
+  --shadow-freeapi: 0 4px 12px -2px rgba(16, 46, 18, 0.03);
+  --shadow-freeapi-lg: 0 12px 24px -4px rgba(16, 46, 18, 0.05);
+}
+
+@layer base {
+  body {
+    @apply bg-beige-50 text-forest-900/80 antialiased min-h-screen font-sans selection:bg-forest-100;
+  }
+}
+
+@layer components {
+  .container-freeapi {
+    @apply max-w-7xl mx-auto px-6;
+  }
+
+  .btn-freeapi-primary {
+    @apply px-8 py-3 bg-forest-900/90 hover:bg-forest-900 text-beige-50 rounded-xl font-bold transition-all shadow-sm active:scale-95;
+  }
+
+  .btn-freeapi-secondary {
+    @apply px-6 py-2.5 bg-beige-100/40 hover:bg-beige-100/80 text-forest-900/70 rounded-xl font-semibold transition-all active:scale-95 border border-forest-900/5;
+  }
+
+  .card-freeapi {
+    @apply bg-beige-100/30 border border-forest-900/5 rounded-[1.5rem] p-8 shadow-freeapi transition-all duration-300 hover:shadow-freeapi-lg hover:bg-beige-100/60;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+.loader {
+  @apply w-10 h-10 border-[3px] border-forest-100 border-b-forest-500 rounded-full inline-block;
+  animation: rotation 1s linear infinite;
+}
+
+@keyframes rotation {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
