@@ -26,7 +26,8 @@ While the assignment suggested separate projects for each API, this implementati
 ## 🛠️ Integrated API Modules
 The application fetches and displays data from the following FreeAPI endpoints:
 
-1.  **Random Users:** Detailed user profiles with location and contact data.
+1.  **Authentication:** Complete flow with registration, login, logout, and persistent user sessions.
+2.  **Random Users:** Detailed user profiles with location and contact data.
 2.  **YouTube Content:** Trending video streams with thumbnail previews.
 3.  **Product Catalog:** Random product listings with category filtering.
 4.  **Quotes:** Curated inspirational wisdom.

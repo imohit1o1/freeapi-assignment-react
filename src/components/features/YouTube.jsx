@@ -64,7 +64,7 @@ const YouTube = () => {
                     <PlayCircle className="text-beige-50" size={48} />
                   </div>
                 </div>
-                <div className="flex flex-col flex-grow px-1">
+                <div className="flex flex-col grow px-1">
                   <h3 className="font-bold text-lg line-clamp-2 mb-4 text-forest-900 leading-tight">
                     {video.items.snippet.title}
                   </h3>

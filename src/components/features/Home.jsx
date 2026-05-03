@@ -1,15 +1,17 @@
 import { Link } from 'react-router-dom';
-import {
-  Video,
-  ShoppingBag,
-  Quote,
-  MessageSquare,
-  Cat,
-  Utensils,
+import { 
+  Video, 
+  ShoppingBag, 
+  Quote, 
+  MessageSquare, 
+  Cat, 
+  Utensils, 
   Users,
   ArrowRight,
   ExternalLink,
-  Layers
+  Layers,
+  UserCircle,
+  ShieldCheck
 } from 'lucide-react';
 
 const features = [
@@ -27,9 +29,9 @@ const Home = () => {
     <div className="flex flex-col gap-16 py-8 md:py-12">
       {/* Condensed Hero Section */}
       <section className="text-center max-w-4xl mx-auto flex flex-col items-center gap-6 py-4">
-        <div className="flex items-center gap-3 px-4 py-1.5 bg-forest-900/5 border border-forest-900/10 rounded-full text-forest-900/60 text-xs font-bold uppercase tracking-widest">
-          <Layers size={14} className="text-forest-500" />
-          <span>React Mastery • FreeAPI Ecosystem</span>
+        <div className="flex items-center gap-3 px-3 py-1 bg-forest-900/5 border border-forest-900/5 rounded-full text-forest-900/40 text-[10px] font-bold uppercase tracking-[0.2em]">
+          <Layers size={12} className="text-forest-500/50" />
+          <span>ChaiCode Cohort • Learning React</span>
         </div>
 
         <h1 className="text-4xl md:text-5xl font-bold tracking-tight text-forest-900/90 leading-tight">
@@ -38,19 +40,19 @@ const Home = () => {
         </h1>
 
         <p className="text-base md:text-lg text-forest-900/50 font-medium max-w-2xl leading-relaxed">
-          In this assignment, you'll transform API documentation into clean, structured user interfaces.
-          Analyze response structures, design intuitive layouts, and build professional React applications
-          that display data with absolute clarity.
+          In this assignment, you'll transform API documentation into clean, structured user interfaces. 
+          Analyze response structures, design intuitive layouts, and build professional React applications 
+           that display data with absolute clarity.
         </p>
 
         <div className="flex items-center gap-4">
           <a href="#explore" className="btn-freeapi-primary px-6 py-2.5 text-xs uppercase tracking-widest">
             Start Building
           </a>
-          <a
-            href="https://freeapi.app"
-            target="_blank"
-            rel="noreferrer"
+          <a 
+            href="https://freeapi.app" 
+            target="_blank" 
+            rel="noreferrer" 
             className="flex items-center gap-2 text-forest-900/40 hover:text-forest-900 font-bold transition-colors text-xs"
           >
             Review Docs <ExternalLink size={14} />
@@ -75,8 +77,8 @@ const Home = () => {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {features.map((feature) => (
-              <Link
-                key={feature.name}
+              <Link 
+                key={feature.name} 
                 to={feature.path}
                 className="card-freeapi group flex flex-col gap-4 !p-6"
               >

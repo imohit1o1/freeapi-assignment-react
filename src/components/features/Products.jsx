@@ -67,7 +67,7 @@ const Products = () => {
                     <span className="text-xs font-black text-forest-dark">{product.rating}</span>
                   </div>
                 </div>
-                <div className="flex flex-col flex-grow">
+                <div className="flex flex-col grow">
                   <div className="flex items-center gap-2 mb-2">
                     <Tag size={12} className="text-forest" />
                     <span className="text-[10px] font-black uppercase tracking-widest text-forest/60">{product.category}</span>

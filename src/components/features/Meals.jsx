@@ -59,7 +59,7 @@ const Meals = () => {
                     className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                   />
                 </div>
-                <div className="flex flex-col flex-grow px-2 pb-2">
+                <div className="flex flex-col grow px-2 pb-2">
                   <h3 className="font-bold text-lg mb-4 text-slate-900 group-hover:text-forest transition-colors duration-300">
                     {meal.strMeal}
                   </h3>
